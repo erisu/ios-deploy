@@ -13,9 +13,8 @@
   },
   "scripts": {
     "preinstall": "./src/scripts/check_reqs.sh && xcodebuild",
-    "build-test": "npm run pycompile && xcodebuild test -scheme ios-deploy-tests",
-    "test": "npm run build-test",
-    "pycompile": "python -m py_compile src/scripts/*.py",
+    "pretest": "python3 -m py_compile src/scripts/*.py",
+    "test": "xcodebuild test -scheme ios-deploy-tests",
     "postversion": "echo \\\"$npm_package_version\\\" > src/ios-deploy/version.h"
   },
   "files": [
