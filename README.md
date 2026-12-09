@@ -1,4 +1,7 @@
-[![Build Status](https://travis-ci.org/ios-control/ios-deploy.svg?branch=master)](https://travis-ci.org/ios-control/ios-deploy)
+[![npm - Latest](https://img.shields.io/npm/v/ios-deploy/latest?label=Latest%20Release%20(npm))](https://www.npmjs.com/package/ios-deploy)
+
+[![GitHub](https://img.shields.io/github/package-json/v/ios-control/ios-deploy?label=Development%20(Git))](https://github.com/ios-control/ios-deploy)
+[![GitHub - CI Test Workflow](https://github.com/ios-control/ios-deploy/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/ios-control/ios-deploy/actions/workflows/ci.yml?query=branch%3Amaster)
 
 ios-deploy
 ==========
