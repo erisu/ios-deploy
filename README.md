@@ -16,18 +16,11 @@ Install and debug iOS apps from the command line. Designed to work on un-jailbro
 
 #### Tested Configurations
 The ios-deploy binary in Homebrew should work on macOS 10.0+ with Xcode7+. It has been most recently tested with the following configurations:
- - macOS 10.14 Mojave, 10.15 Catalina and preliminary testing on 11.0b BigSur
- - iOS 13.0 and preliminary testing on iOS 14.0b
- - Xcode 11.3, 11.6 and preliminary testing on Xcode 12 betas
- - x86 and preliminary testing on Arm64e based Apple Macintosh Computers
 
-## Roadmap
-
-See our [milestones](https://github.com/phonegap/ios-deploy/milestones).
-	
-## Development
-
-The 1.x branch has been archived (renamed for now), all development is to be on the master branch for simplicity, since the planned 2.x development (break out commands into their own files) has been abandoned for now.
+* macOS 10.14 Mojave, 10.15 Catalina and preliminary testing on 11.0b BigSur
+* iOS 13.0 and preliminary testing on iOS 14.0b
+* Xcode 11.3, 11.6 and preliminary testing on Xcode 12 betas
+* x86 and preliminary testing on Arm64e based Apple Macintosh Computers
 
 ## Installation
 
@@ -40,14 +33,6 @@ Install ios-deploy via [Homebrew](https://brew.sh/) by running:
 
 ```
 brew install ios-deploy
-```
-
-## Testing
-
-Run:
-
-```
-python -m py_compile src/scripts/*.py && xcodebuild -target ios-deploy && xcodebuild test -scheme ios-deploy-tests
 ```
 
 ## Usage
@@ -169,14 +154,6 @@ The commands below assume that you have an app called `my.app` with bundle id `b
     // get more properties of the bundle
     ios-deploy -B -j --key=UIFileSharingEnabled,CFBundlePackageType
     ios-deploy -B -j --key=UIFileSharingEnabled --key=CFBundlePackageType
-
-
-## Demo
-
-The included demo.app represents the minimum required to get code running on iOS.
-
-* `make demo.app` will generate the demo.app executable. If it doesn't compile, modify `IOS_SDK_VERSION` in the Makefile.
-* `make debug` will install demo.app and launch a LLDB session.
 
 ## Notes
 
